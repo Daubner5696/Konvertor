@@ -4,7 +4,7 @@ Prevod obrázkov, zvuku, videa a PDF priamo v prehliadači. Súbory neopustia za
 
 Online: https://daubner5696.github.io/Konvertor/
 
-Verzia pre Windows bez internetu, napríklad na USB: [Konvertor.exe](https://daubner5696.github.io/Konvertor/stiahnut/Konvertor.exe) (18 MB)
+Verzia pre Windows bez internetu, napríklad na USB: [Konvertor-1.2.exe](https://daubner5696.github.io/Konvertor/stiahnut/Konvertor-1.2.exe) (18 MB)
 
 | Nástroj | Čo robí |
 |---|---|
