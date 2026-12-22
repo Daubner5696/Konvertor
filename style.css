@@ -8,7 +8,6 @@ body.over{outline:6px solid var(--go);outline-offset:-6px;min-height:100vh}
 main{max-width:1160px;margin:auto;padding:clamp(20px,4vw,48px) max(16px,4vw)}
 h1{font-size:clamp(32px,5.5vw,52px);line-height:1.05;font-weight:800;margin:0 0 8px;letter-spacing:-.02em;outline:0}
 h2{font-size:22px;font-weight:800;margin:32px 0 12px}
-.brand{display:flex;align-items:center;gap:14px;margin-bottom:10px}.brand h1{margin:0}.brand img{width:clamp(56px,9vw,80px);height:auto;flex:none}
 .lead{margin:0 0 24px;color:var(--soft);max-width:60ch}
 footer{margin-top:40px;font-size:14px;color:var(--soft)}footer a{color:inherit}
 .card,.set,.drop,.menu a{background:var(--card);border-radius:6px;box-shadow:0 2px 0 #0002,0 10px 24px #0000001f}
