@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<title>Konvertor súborov</title>
+<meta name="description" content="Prevod obrázkov, zvuku, videa a PDF priamo v prehliadači. Súbory neopustia zariadenie.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p id="msg" role="alert" hidden></p>
+<section id="home">
+<h1 id="h-h" tabindex="-1">Konvertor súborov</h1>
+<p class="lead">Obrázky, zvuk, video a PDF. Všetko beží priamo v tvojom zariadení, súbory sa nikam neposielajú.</p>
+<label class="any"><input class="vh" type="file" id="any" multiple><b>Vlož hocijaký súbor</b><span>a otvorí sa správny nástroj, alebo si vyber z menu</span></label>
+<nav class="menu" aria-label="Obrázky, zvuk a video">
+<a href="#obrazky" class=big><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#2f7fe0"/><stop offset="1" stop-color="#bfe4f5"/></linearGradient><linearGradient id="w" x2="0" y2="1"><stop stop-color="#5fb4d8"/><stop offset="1" stop-color="#155a9c"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0h480v270H0z"/><circle cx="366" cy="62" r="26" fill="#fff3c4"/>
+<path fill="#93b3d3" d="M0 170 70 96l44 38 60-72 66 74 52-44 74 66 54-40 60 60v30H0z"/>
+<path fill="#fff" d="m174 62 27 30-14 6-12-8-13 12-12-11zM70 96l17 15-10 5-9-5-9 8-5-7z"/>
+<path fill="#3f6b8f" d="M0 186c60-44 104-36 160-14s96-34 160-20 100-6 160 14v30H0z"/>
+<path fill="url(#w)" d="M0 186h480v84H0z"/><path stroke="#fff" stroke-opacity=".55" stroke-width="2" d="M330 200h76M344 212h48M356 224h26"/>
+<path fill="#1f4a44" d="M0 270v-60c40-10 90 4 130 24s70 24 96 36z"/>
+<path fill="#16352f" d="m34 214 18-60 18 60zm34 12 15-50 15 50z"/>
+<path fill="#e4412b" d="M262 214h74l-12 16h-50z"/><path fill="#fff" d="M298 208v-56l30 56zM293 208v-44l-24 44z"/></svg><b>Obrázky</b><span>HEIC, JPG, PNG, WebP, TIFF, GIF, SVG…</span></a>
+<a href="#zvuk" class=big><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#0d5f63" d="M0 0h320v200H0z"/><path stroke="#ffc91f" stroke-width="7" stroke-linecap="round" d="M22 92v16"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M34 60v79"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M46 42v115"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M58 44v111"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M70 62v77"/><path stroke="#ffc91f" stroke-width="7" stroke-linecap="round" d="M82 82v35"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M94 90v20"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M106 90v19"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M118 76v47"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M130 63v74"/><path stroke="#ffc91f" stroke-width="7" stroke-linecap="round" d="M142 63v74"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M154 80v39"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M166 74v52"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M178 45v109"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M190 31v138"/><path stroke="#ffc91f" stroke-width="7" stroke-linecap="round" d="M202 37v125"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M214 61v78"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M226 89v23"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M238 77v47"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M250 74v52"/><path stroke="#ffc91f" stroke-width="7" stroke-linecap="round" d="M262 85v30"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M274 86v28"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M286 83v35"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M298 89v22"/></svg><b>Zvuk</b><span>MP3, WAV, M4A, FLAC, OGG, aj zvuk z videa</span></a>
+<a href="#video" class=big><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#7a1f3d" d="M0 0h320v200H0z"/><path fill="#0003" d="M48 46h234v122H48z"/><path fill="#1b1810" d="M42 38h234v122H42z"/><path fill="#fff" d="M50 44h14v10h-14zM50 144h14v10h-14z"/><path fill="#fff" d="M75 44h14v10h-14zM75 144h14v10h-14z"/><path fill="#fff" d="M100 44h14v10h-14zM100 144h14v10h-14z"/><path fill="#fff" d="M125 44h14v10h-14zM125 144h14v10h-14z"/><path fill="#fff" d="M150 44h14v10h-14zM150 144h14v10h-14z"/><path fill="#fff" d="M175 44h14v10h-14zM175 144h14v10h-14z"/><path fill="#fff" d="M200 44h14v10h-14zM200 144h14v10h-14z"/><path fill="#fff" d="M225 44h14v10h-14zM225 144h14v10h-14z"/><path fill="#fff" d="M250 44h14v10h-14zM250 144h14v10h-14z"/><path fill="#f0a24a" d="M50 60h218v78H50z"/><path fill="#d9603b" d="m50 138 60-44 44 26 50-36 64 40v14z"/><circle cx="159" cy="99" r="27" fill="#fff"/><path fill="#7a1f3d" d="m150 84 25 15-25 15z"/></svg><b>Video</b><span>MOV na MP4, WebM, GIF, zmenšenie, strih</span></a>
+</nav>
+<h2>PDF</h2>
+<nav class="menu" aria-label="PDF">
+<a href="#pdf-obrazky"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#d43a2f" d="M0 0h320v200H0z"/><g transform="translate(36 42)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g><path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M142 100h34m-14-14 14 14-14 14"/><g transform="translate(200 36)"><path fill="#0003" d="M5 6h84v64H5z"/><path fill="#fff" d="M0 0h84v64H0z"/><path fill="#5fb4e6" d="M5 5h74v54H5z"/><circle cx="64" cy="18" r="7" fill="#fff3c4"/><path fill="#1f5a50" d="M5 59V42l18-16 16 14 14-10 26 20v14z"/></g><g transform="translate(214 100)"><path fill="#0003" d="M5 6h84v64H5z"/><path fill="#fff" d="M0 0h84v64H0z"/><path fill="#5fb4e6" d="M5 5h74v54H5z"/><circle cx="64" cy="18" r="7" fill="#fff3c4"/><path fill="#1f5a50" d="M5 59V42l18-16 16 14 14-10 26 20v14z"/></g></svg><b>PDF na obrázky</b><span>Celé PDF alebo vybrané strany na JPG či PNG</span></a>
+<a href="#obrazky-pdf"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#2467c9" d="M0 0h320v200H0z"/><g transform="translate(28 36)"><path fill="#0003" d="M5 6h84v64H5z"/><path fill="#fff" d="M0 0h84v64H0z"/><path fill="#5fb4e6" d="M5 5h74v54H5z"/><circle cx="64" cy="18" r="7" fill="#fff3c4"/><path fill="#1f5a50" d="M5 59V42l18-16 16 14 14-10 26 20v14z"/></g><g transform="translate(42 100)"><path fill="#0003" d="M5 6h84v64H5z"/><path fill="#fff" d="M0 0h84v64H0z"/><path fill="#5fb4e6" d="M5 5h74v54H5z"/><circle cx="64" cy="18" r="7" fill="#fff3c4"/><path fill="#1f5a50" d="M5 59V42l18-16 16 14 14-10 26 20v14z"/></g><path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M146 100h34m-14-14 14 14-14 14"/><g transform="translate(204 42)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g></svg><b>Obrázky do PDF</b><span>Fotky a skeny do jedného dokumentu</span></a>
+<a href="#pdf-spojit"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#1b1810" d="M0 0h320v200H0z"/><g transform="translate(24 30)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g><g transform="translate(62 58)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g><path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M172 100h34m-14-14 14 14-14 14"/><g transform="translate(222 42)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g></svg><b>Spojiť PDF</b><span>Viac súborov alebo ich častí do jedného</span></a>
+<a href="#pdf-strany"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#0d5f63" d="M0 0h320v200H0z"/><g transform="translate(18 42)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g><g transform="translate(118 42)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g><g opacity=".4"><g transform="translate(218 42)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g></g><circle cx="98" cy="146" r="17" fill="#ffc91f"/><circle cx="198" cy="146" r="17" fill="#ffc91f"/><path fill="none" stroke="#1b1810" stroke-width="5" d="m90 146 6 7 11-13M190 146l6 7 11-13"/></svg><b>Rozdeliť a upraviť</b><span>Vybrať, vyhodiť, otočiť a zoradiť strany</span></a>
+<a href="#pdf-zmensit"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#7a1f3d" d="M0 0h320v200H0z"/><g transform="translate(40 26) scale(1.3)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g><path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M174 104h34m-14-14 14 14-14 14"/><g transform="translate(232 74) scale(.62)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g></svg><b>Zmenšiť PDF</b><span>Menší súbor na poslanie e-mailom</span></a>
+<a href="#pdf-text"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#2467c9" d="M0 0h320v200H0z"/><g transform="translate(36 42)"><path fill="#0003" d="M5 6h84v112H5z"/><path fill="#fff" d="M0 0h62l22 22v90H0z"/><path fill="#c9c2ae" d="M62 0v22h22z"/><path stroke="#a9a38f" stroke-width="5" d="M12 38h60M12 52h60M12 66h44M12 80h60M12 94h34"/></g><path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M142 100h34m-14-14 14 14-14 14"/><path stroke="#fff" stroke-width="8" stroke-linecap="round" d="M204 60h86M204 82h66M204 104h86M204 126h50M204 148h76"/></svg><b>Text z PDF</b><span>Vytiahne text do súboru TXT</span></a>
+</nav>
+</section>
+
+<section id="tool" hidden>
+<a class="back" href="#">← Hlavné menu</a>
+<h1 id="t-h" tabindex="-1"></h1>
+<p class="lead" id="t-d"></p>
+<div class="top">
+<label class="drop"><input class="vh" type="file" id="file" multiple><div id="t-art"></div><b id="t-pick"></b><span>Môžeš vybrať aj viac súborov naraz</span></label>
+
+<fieldset class="set for-img">
+<fieldset><legend>Previesť na</legend><div class="f" id="i-fmt"></div><p class="note" id="i-note"></p></fieldset>
+<div id="i-qbox"><label class="l" for="i-q">Kvalita <output id="i-qo" for="i-q"></output></label><input type="range" id="i-q" min="40" max="100" step="5"></div>
+<div><label class="l" for="i-size">Veľkosť</label><select id="i-size"><option value="0">Pôvodné rozmery</option><option value="3000">Dlhšia strana max. 3000 px</option><option value="1920">Dlhšia strana max. 1920 px</option><option value="1280">Dlhšia strana max. 1280 px</option><option value="800">Dlhšia strana max. 800 px</option></select></div>
+</fieldset>
+
+<fieldset class="set for-aud" id="a-set">
+<fieldset><legend>Previesť na</legend><div class="f n3" id="a-fmt"></div><p class="note" id="a-note"></p></fieldset>
+<div id="a-rbox"><label class="l" for="a-rate">Kvalita</label><select id="a-rate"><option value="320">Najvyššia (320 kb/s)</option><option value="192">Vysoká (192 kb/s)</option><option value="128">Bežná (128 kb/s)</option><option value="64">Malý súbor, reč (64 kb/s)</option></select></div>
+<fieldset><legend>Vystrihnúť časť (nepovinné)</legend><div class="two"><input type="text" id="a-from" placeholder="od, napr. 0:15" aria-label="Začiatok strihu" autocomplete="off"><input type="text" id="a-to" placeholder="do, napr. 1:30" aria-label="Koniec strihu" autocomplete="off"></div></fieldset>
+</fieldset>
+
+<fieldset class="set for-vid" id="v-set">
+<fieldset><legend>Previesť na</legend><div class="f n5" id="v-fmt"></div><p class="note" id="v-note"></p></fieldset>
+<div class="two"><div><label class="l" for="v-res">Rozlíšenie</label><select id="v-res"><option value="0">Pôvodné</option><option value="1080">1080p</option><option value="720">720p</option><option value="480">480p</option><option value="240">240p</option></select></div><div><label class="l" for="v-q">Kvalita</label><select id="v-q"><option value="max">Najlepšia</option><option value="mid">Stredná</option><option value="small">Malý súbor</option></select></div></div><label class="chk" id="v-mbox"><input type="checkbox" id="v-mute">Odstrániť zvuk</label>
+<fieldset><legend>Vystrihnúť časť (nepovinné)</legend><div class="two"><input type="text" id="v-from" placeholder="od, napr. 0:15" aria-label="Začiatok strihu" autocomplete="off"><input type="text" id="v-to" placeholder="do, napr. 1:30" aria-label="Koniec strihu" autocomplete="off"></div></fieldset>
+</fieldset>
+
+<fieldset class="set for-pdf" id="p-set">
+<fieldset><legend>Výsledok</legend><div class="f" id="p-fmt"></div><p class="note" id="p-note"></p></fieldset>
+<div id="p-howbox"><label class="l" for="p-how">Rozdelenie</label><select id="p-how"></select></div>
+<div id="p-dpibox"><label class="l" for="p-dpi">Rozlíšenie</label><select id="p-dpi"><option value="72">72 dpi, najmenšie</option><option value="100">100 dpi, na obrazovku</option><option value="150">150 dpi, bežné</option><option value="200">200 dpi, ostré</option><option value="300">300 dpi, na tlač</option></select></div>
+<div id="p-qbox"><label class="l" for="p-q">Kvalita obrázkov <output id="p-qo" for="p-q"></output></label><input type="range" id="p-q" min="40" max="100" step="5"></div>
+<div id="p-paperbox"><label class="l" for="p-paper">Strana pre vložené obrázky</label><select id="p-paper"><option value="auto">Podľa tvaru obrázka</option><option value="a4">A4 s okrajom</option></select></div>
+<label class="chk" id="p-shrinkbox"><input type="checkbox" id="p-shrink">Zmenšiť súbor</label>
+</fieldset>
+</div>
+
+<section class="for-img">
+<div class="bar" id="i-bar"><strong id="i-sum" role="status"></strong><button id="i-clear">Vymazať zoznam</button><button class="p" id="i-all">Stiahnuť všetko (ZIP)</button></div>
+<ul class="grid" id="i-list"></ul></section>
+<section class="for-aud">
+<div class="bar" id="a-bar"><strong id="a-sum" role="status"></strong><button id="a-clear">Vymazať zoznam</button><button id="a-all">Stiahnuť všetko (ZIP)</button><button id="a-stop">Zastaviť</button><button class="p" id="a-go"></button></div>
+<p class="err" id="a-err" role="alert"></p>
+<ul class="rows" id="a-list"></ul></section>
+<section class="for-vid">
+<div class="bar" id="v-bar"><strong id="v-sum" role="status"></strong><button id="v-clear">Vymazať zoznam</button><button id="v-all">Stiahnuť všetko (ZIP)</button><button id="v-stop">Zastaviť</button><button class="p" id="v-go"></button></div>
+<p class="err" id="v-err" role="alert"></p>
+<ul class="rows" id="v-list"></ul></section>
+<section class="for-pdf">
+<div class="bar" id="p-bar"><strong id="p-sum" role="status"></strong><button id="p-clear">Vymazať zoznam</button><button id="p-stop">Zastaviť</button><button class="p" id="p-go"></button></div>
+<progress id="p-prog" max="1" aria-label="Priebeh" hidden></progress>
+<p class="err" id="p-err" role="alert"></p>
+<div id="p-res"></div>
+<div id="p-list"></div></section>
+</section>
+<footer>Pri prvom prevode zvuku a niektorých videí sa stiahne prevodník (31 MB). <a href="https://github.com/Daubner5696/Konvertor">Zdrojový kód a licencie</a></footer>
+<noscript><p>Appka potrebuje zapnutý JavaScript.</p></noscript>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
