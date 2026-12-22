@@ -1,6 +1,6 @@
 @font-face{font-family:Figtree;src:url(vendor/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Figtree;src:url(vendor/figtree-latin-ext-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB}
-:root{color-scheme:light dark;--bg:light-dark(#ffc91f,#2b2412);--ink:light-dark(#1b1810,#fbf3da);--card:light-dark(#fff,#3d3420);--well:light-dark(#ece7d8,#2b2412);--soft:light-dark(#4d4115,#d3c69d);--mute:light-dark(#625c4c,#cdc2a2);--line:light-dark(#d9d3c2,#655839);--go:light-dark(#0b4fd6,#8db6ff);--goink:light-dark(#fff,#0c1a38);--bad:light-dark(#b3201a,#ff9d92)}
+:root{color-scheme:only light;--bg:#ffc91f;--ink:#1b1810;--card:#fff;--well:#ece7d8;--soft:#4d4115;--mute:#625c4c;--line:#d9d3c2;--go:#0b4fd6;--goink:#fff;--bad:#b3201a}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
