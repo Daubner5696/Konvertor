@@ -5,14 +5,18 @@
 <title>Konvertor súborov</title>
 <meta name="description" content="Prevod obrázkov, zvuku, videa a PDF priamo v prehliadači. Súbory neopustia zariadenie.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="icon.svg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Konvertor">
+<meta name="theme-color" content="#ffc91f">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 <p id="msg" role="alert" hidden></p>
 <section id="home">
-<h1 id="h-h" tabindex="-1">Konvertor súborov</h1>
+<div class="brand"><img src="icon.svg" alt="" width="72" height="72"><h1 id="h-h" tabindex="-1">Konvertor súborov</h1></div>
 <p class="lead">Obrázky, zvuk, video a PDF. Všetko beží priamo v tvojom zariadení, súbory sa nikam neposielajú.</p>
 <label class="any"><input class="vh" type="file" id="any" multiple><b>Vlož hocijaký súbor</b><span>a otvorí sa správny nástroj, alebo si vyber z menu</span></label>
 <nav class="menu" aria-label="Obrázky, zvuk a video">
